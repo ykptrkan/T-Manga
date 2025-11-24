@@ -1,0 +1,7 @@
+customtkinter
+aiohttp
+aiofiles
+curl-cffi
+beautifulsoup4
+Pillow
+requests
